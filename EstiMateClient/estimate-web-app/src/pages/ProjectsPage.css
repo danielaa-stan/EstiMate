@@ -1,0 +1,179 @@
+.app-layout {
+  min-height: 100vh;
+  color: #1a1a1a;
+}
+
+/* BRAND HEADER */
+.brand-header {
+height: 60px;
+  border-bottom: 1px solid #f0f0f0;
+  padding: 0 40px;
+  display: flex;
+  align-items: center;
+}
+
+.header-inner {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand-logo {
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: -1px;
+  color: #1e293b;
+}
+
+.logo-accent {
+  color: #0066ff;
+  font-weight: 800;
+}
+
+.nav-link {
+  margin: 0 1rem;
+  color: #64748b;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.projects-page {
+  min-height: 100vh;
+  padding: 48px 32px;
+  background:
+    radial-gradient(1200px 400px at top center, #e8f0ff 0%, transparent 60%),
+    linear-gradient(180deg, #f9fafb 0%, #eef2f7 100%);
+}
+
+.nav-link.active {
+  color: #3b82f6;
+  border-bottom: 2px solid #3b82f6;
+  padding-bottom: 20px;
+}
+
+/* CONTENT CONTAINER */
+
+
+.projects-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 3rem 2rem; /* Це відповідає 48px зверху і 32px з боків */
+  box-sizing: border-box;
+}
+.page-intro {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2.5rem;
+}
+
+.page-title {
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 0;
+}
+
+.page-subtitle {
+  color: #64748b;
+  margin-top: 0.5rem;
+}
+
+/* Кнопка в заголовку */
+.create-btn-top {
+  background: #3b82f6;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.create-btn-top:hover {
+  background: #2563eb;
+}
+
+/* Оверлей для панелі */
+.panel-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(2px);
+  z-index: 30;
+}
+
+.projects-title {
+  position: relative;
+  letter-spacing: -0.02em;
+  color: #0f172a;
+;
+  text-align: center;
+}
+
+.projects-title::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -14px;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 3px;
+  border-radius: 3px;
+  background: linear-gradient(90deg, #3b82f6, #6366f1);
+} 
+
+.projects-title span {
+  font-weight: 400;
+  color: #6b7280;
+}
+
+/* сучасна адаптивна grid-сітка */
+.projects-grid {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 28px;
+}
+
+.page-message {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  color: #4b5563;
+  text-align: center;
+}
+
+.page-message.error {
+  color: #dc2626;
+}
+
+.projects-page-container {
+    /* Зміна фону на світло-сірий (або виберіть свій колір) */
+    background-color: #f0f2f5; 
+    min-height: 100vh; /* Займати всю висоту екрана */
+    padding: 20px 40px; /* Збільшення відступів по краях */
+    text-align: center;
+}
+
+/* Стиль для заголовка */
+.projects-page-container h1 {
+    color: #212529; /* Чорний або темний колір тексту */
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* 2. Стиль для контейнера сітки (Grid) */
+.project-list-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); 
+    gap: 25px;
+    max-width: 1200px; 
+    margin: 0 auto;   
+}

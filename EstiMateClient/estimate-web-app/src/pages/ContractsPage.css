@@ -1,0 +1,90 @@
+/* ContractsPage.css */
+.contracts-page {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 48px 32px; /* 48px зверху/знизу, 32px з боків */
+  box-sizing: border-box;
+}
+
+.contracts-header {
+  margin-bottom: 32px;
+}
+
+.table-container {
+  background: white;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  overflow: hidden;
+}
+
+.contracts-page .page-title, 
+.contracts-page .page-subtitle {
+  text-align: left; 
+}
+
+.contracts-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.contracts-table th {
+  background: #e7edf3;
+  padding: 16px 24px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.025em;
+}
+
+.table-row {
+  border-top: 1px solid #f1f5f9;
+  transition: background 0.2s;
+}
+
+.table-row:hover {  
+  background: #e7edf3;
+}
+
+.contracts-table td {
+  padding: 16px 24px;
+  font-size: 15px;
+  color: #0f172a;
+}
+
+.status-badge {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status-badge.active { background: #dcfce7; color: #166534; }
+.status-badge.completed { background: #f1f5f9; color: #475569; }
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.user-avatar {
+  width: 32px;
+  height: 32px;
+  background: #3b82f6;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.price-cell {
+  font-weight: 600;
+  color: #0f172a;
+}

@@ -1,0 +1,82 @@
+.project-actions-container {
+    position: relative;
+    align-self: center; 
+}
+
+.actions-toggle-btn {
+    background: none;
+    border: none;
+    width: 57px;
+    height: 57px;
+    color: #6b7280;
+    font-size: 1.25rem;
+    padding: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.15s;
+    line-height: 0.5; /* Для коректного відображення "•••" */
+}
+
+.actions-toggle-btn:hover {
+    background: #f3f4f6;
+    color: #111827;
+}
+
+.actions-dropdown {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    z-index: 10;
+    
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    
+    min-width: 150px;
+    padding: 4px 0;
+    margin-top: 8px; /* Відступ від кнопки */
+}
+
+.dropdown-item {
+    display: block;
+    width: 100%;
+    padding: 10px 14px;
+    text-align: left;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 0.9rem;
+    color: #374151;
+    transition: background 0.1s;
+}
+
+.dropdown-item:hover {
+    background: #f3f4f6;
+}
+
+/* Спеціальний стиль для видалення */
+.dropdown-item.delete {
+    color: #ef4444; /* Червоний колір */
+}
+
+/* ProjectActionsMenu.css */
+
+.dropdown-item.disabled {
+    color: #a0aec0; /* Сірий колір */
+    cursor: not-allowed;
+    background-color: #f7fafc;
+}
+
+.dropdown-item.disabled:hover {
+    background-color: #f7fafc;
+    color: #a0aec0;
+}
+
+.dropdown-info {
+    padding: 8px 12px;
+    font-size: 11px;
+    color: #718096;
+    border-top: 1px solid #edf2f7;
+    font-style: italic;
+}

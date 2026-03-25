@@ -1,0 +1,32 @@
+
+/* Slightly tighter than project page */
+.bid-context .panel-properties {
+  margin: 32px;
+}
+
+/* Make title feel like a sub-page, not a root page */
+.bid-context .bid-title {
+  font-size: 22px;
+  margin-bottom: 24px;
+}
+
+/* Properties feel more compact */
+.bid-context .property-row {
+  grid-template-columns: 110px 1fr;
+}
+
+/* Labels slightly softer */
+.bid-context .property-label {
+  color: #6b7280;
+}
+
+/* Status pill less prominent */
+.bid-context .status-pill {
+  font-size: 12px;
+  padding: 3px 8px;
+}
+
+/* Back link sits closer to top */
+.bid-context .bid-back {
+  margin-bottom: 16px;
+}

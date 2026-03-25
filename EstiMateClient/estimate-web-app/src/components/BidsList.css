@@ -1,0 +1,134 @@
+/* =========================
+   Bids list container
+========================= */
+.bids-list {
+  margin-top: 16px;
+}
+
+/* Header */
+.bids-header {
+  font-size: 14px;
+  font-weight: 600;
+  color: #0f172a;
+  margin-bottom: 12px;
+
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.bids-count {
+  font-size: 12px;
+  color: #64748b;
+}
+
+/* Empty / loading / error */
+.bids-state {
+  font-size: 14px;
+  color: #64748b;
+  padding: 12px 0;
+}
+
+.bids-state.error {
+  color: #dc2626;
+}
+
+.bids-empty {
+  font-size: 14px;
+  color: #64748b;
+  font-style: italic;
+  padding: 8px 0;
+}
+
+
+.bid-actions-footer {
+    display: flex;
+    justify-content: flex-end; 
+    gap: 15px;
+    margin-top: 30px;
+}
+
+/* =========================
+   Bid items
+========================= */
+.bids-items {
+  display: flex;
+  flex-direction: column;
+  border-radius: 8px;
+  border: 1px solid #f1f5f9;
+  overflow: hidden;
+}
+
+.bid-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 12px 14px;
+  background: #ffffff;
+
+  border-bottom: 1px solid #f1f5f9;
+  transition: background 0.12s ease;
+}
+
+.bid-item:last-child {
+  border-bottom: none;
+}
+
+.bid-item:hover {
+  background: #f8fafc;
+}
+
+.bid-item.is-accepted {
+    background-color: #ecfdf5; /* Light green background for accepted bids */
+    border: 1px solid #10b981; /* Green border for accepted bids */
+    border-left: 4px solid #10b981;
+}
+
+.bid-item.is-accepted:last-child {
+    border-bottom: 1px solid #10b981; /* Maintain border consistency */
+}
+
+.bid-item.is-accepted .bid-price {
+    font-weight: 700;
+    color: #065f46; /* Darker green for accepted bid price */       
+}
+
+.bid-status {
+    display: flex;
+    align-items: center;
+    margin-left: 10px;
+}
+
+.bid-status-icon {
+    margin-left: 8px;
+    font-size: 16px;
+    color: #10b981; /* Green color for the checkmark */
+    line-height: 1;
+}
+
+/* Left side */
+.bid-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.bid-contractor {
+  font-size: 14px;
+  font-weight: 500;
+  color: #0f172a;
+}
+
+.bid-date {
+  font-size: 12px;
+  color: #64748b;
+}
+
+/* Right side */
+.bid-price {
+  font-size: 14px;
+  font-weight: 600;
+  color: #dc2626;
+  white-space: nowrap;
+}

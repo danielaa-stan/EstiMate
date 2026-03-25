@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f8fafc; /* Трохи світліший колір для сучасного вигляду */
+  min-height: 100vh;
+  /* Прибираємо justify-content, він тут не потрібен */
+}
+
+/* Гарантуємо, що кореневий елемент React займає всю висоту */
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}

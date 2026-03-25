@@ -1,0 +1,69 @@
+/* Global layout and header styles shared across pages */
+
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f8fafc;
+}
+
+.brand-header {
+  height: 64px;
+  border-bottom: 1px solid #f8fafc;
+  padding: 0 32px;
+  display: flex;
+  align-items: center;
+  background: #ffffff;
+  box-shadow: 0 1px 0 rgba(15,23,42,0.03);
+  z-index: 50;
+  position: sticky;
+  top: 0;
+}
+
+.header-inner {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.brand-logo {
+  font-size: 1.25rem;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  color: #0f172a;
+}
+
+.logo-accent { color: #2563eb; }
+
+.main-nav { display: flex; gap: 0.75rem; align-items: center; }
+.nav-link {
+  color: #64748b;
+  text-decoration: none;
+  font-weight: 600;
+  display: inline-block;
+  padding: 8px 6px 6px; /* reserve space for underline to avoid jump */
+  border-bottom: 2px solid transparent; /* keep layout stable */
+  transition: color 150ms ease, border-color 150ms ease;
+}
+.nav-link.active {
+  color: #2563eb;
+  border-bottom-color: #2563eb; /* reveal underline without changing layout */
+}
+
+.user-section { display:flex; align-items:center; gap:8px; }
+.user-badge { background:#eef2ff; color:#1f2937; padding:6px 10px; border-radius:8px; font-weight:600; }
+
+/* Center page content area */
+.page-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 28px auto;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+main { flex: 1 0 auto; }

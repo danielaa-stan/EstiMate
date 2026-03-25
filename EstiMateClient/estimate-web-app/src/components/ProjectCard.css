@@ -1,0 +1,88 @@
+.project-card {
+  background-color: #ffffff;
+  border-radius: 14px;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  cursor: pointer;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.12);
+}
+
+.project-card.add-new {
+    border: 2px dashed #9ca3af; /* Пунктирна межа */
+    background-color: #f9fafb;  /* Дуже світлий фон */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    box-shadow: none; /* Без тіні */
+}
+
+.project-card.add-new:hover {
+    background-color: #f3f4f6; /* Трохи темніший фон при наведенні */
+    border-color: #4b5563;
+    transform: none; /* Вимикаємо підняття */
+    box-shadow: none;
+}
+
+.add-new-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    color: #4b5563; /* Середньо-сірий колір */
+}
+
+.add-new-icon {
+    font-size: 3rem; /* Великий плюс */
+    font-weight: 200;
+    line-height: 1;
+}
+
+.add-new-text {
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.card-header h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 12px;
+}
+
+.card-body {
+  flex-grow: 1;
+}
+
+.budget {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #16a34a;
+  margin-bottom: 8px;
+}
+
+.manager {
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+.manager span {
+  font-weight: 500;
+  color: #374151;
+}
+
+.card-footer {
+  text-align: right;
+  font-size: 0.75rem;
+  color: #9ca3af;
+  margin-top: 16px;
+}

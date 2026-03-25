@@ -1,0 +1,348 @@
+/* =========================
+   Overlay
+========================= */
+.panel-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.35);
+  backdrop-filter: blur(6px);
+  z-index: 40;
+  animation: fadeIn 0.2s ease-out;
+  will-change: opacity, transform;
+  -webkit-backface-visibility: hidden;
+  -webkit-transform: translate3d(0,0,0);
+}
+
+/* =========================
+   Panel container
+========================= */
+.project-side-panel {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 560px;
+  max-width: 100%;
+  background: #ffffff;
+  z-index: 50;
+  display: flex;
+
+  border-left: 1px solid #e5e7eb;
+  border-top-left-radius: 14px;
+  border-bottom-left-radius: 14px;
+
+  box-shadow:
+    -12px 0 32px rgba(0, 0, 0, 0.12),
+    -2px 0 8px rgba(0, 0, 0, 0.06);
+
+  animation: slideIn 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform, opacity;
+  -webkit-transform: translate3d(0,0,0);
+  -webkit-backface-visibility: hidden;
+}
+
+/* =========================
+   Layout
+========================= */
+.panel-layout {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+}
+
+/* =========================
+   Header (sticky)
+========================= */
+.panel-header {
+  height: 64px;
+  padding: 0 32px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  background: #ffffff;
+  border-bottom: 1px solid #e6eef8;
+  box-shadow: 0 1px 0 rgba(15, 23, 42, 0.03);
+  position: sticky;
+  top: 0;
+  z-index: 2;
+}
+
+.panel-actions-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.close-btn {
+  width: 57px;
+  height: 57px;
+  border-radius: 8px;
+  border: none;
+  background: transparent;
+
+  font-size: 18px;
+  line-height: 1;
+  color: #6b7280;
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.close-btn:hover {
+  background: #f3f4f6;
+  color: #111827;
+}
+
+.btn-status-complete {
+  background: #0f172a;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.btn-status-complete:hover:not(:disabled) {
+  background: #1e293b;
+  transform: translateY(-1px);
+}
+
+.btn-status-complete:disabled {
+  background: #94a3b8;
+  cursor: not-allowed;
+  opacity: 0.8;
+}
+
+/* =========================
+   Body
+========================= */
+.panel-body {
+  padding: 28px;
+  overflow-y: auto;
+}
+
+/* =========================
+   Title
+========================= */
+.panel-title {
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 24px;
+  color: #0f172a;
+}
+
+/* =========================
+   Properties
+========================= */
+.panel-properties {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 32px;
+}
+
+.property-row {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  align-items: center;
+  font-size: 14px;
+}
+
+.property-label {
+  color: #64748b;
+}
+
+.property-value {
+  color: #0f172a;
+  font-weight: 500;
+}
+
+/* =========================
+   Status
+========================= */
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+
+  border-radius: 999px;
+  background: #eef2ff;
+  color: #4338ca;
+
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* =========================
+   Sections
+========================= */
+.panel-section {
+  margin-bottom: 36px;
+}
+
+.panel-section h3 {
+  font-size: 11px;
+  font-weight: 600;
+  color: #64748b;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  letter-spacing: 0.06em;
+}
+
+.panel-section p {
+  font-size: 15px;
+  color: #334155;
+  line-height: 1.65;
+}
+
+/* =========================
+   Utils
+========================= */
+.mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 12px;
+  color: #64748b;
+}
+
+/* =========================
+   Center states
+========================= */
+.panel-center {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  color: #64748b;
+  font-size: 14px;
+}
+
+.panel-center.error {
+  color: #dc2626;
+}
+
+/* =========================
+   Spinner
+========================= */
+.spinner {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 2px solid #e5e7eb;
+  border-top-color: #0f172a;
+  animation: spin 0.8s linear infinite;
+  margin-bottom: 10px;
+}
+
+/* =========================
+   Animations
+========================= */
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* =========================
+   Mobile tweaks
+========================= */
+@media (max-width: 640px) {
+  .project-side-panel {
+    width: 100%;
+    border-radius: 0;
+  }
+
+  .panel-body {
+    padding: 20px;
+    overflow-y: auto;
+  }
+
+  .panel-title {
+    font-size: 24px;
+  }
+}
+
+/* =========================
+   Notion-style page container
+========================= */
+.panel-page {
+  padding-bottom: 40px;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+/* Pages inside panel should not look like root pages */
+.panel-page .panel-title {
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+/* Properties become compact */
+.panel-page .panel-properties {
+  margin-bottom: 28px;
+}
+
+.panel-page .property-row {
+  grid-template-columns: 100px 1fr;
+  padding: 4px 0;
+}
+
+/* Back button spacing */
+.panel-page .bid-back {
+  margin-bottom: 12px;
+}
+
+/* =========================
+   Back button styling
+========================= */
+.bid-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  background: #f3f4f6;
+  color: #374151;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.08s ease;
+}
+
+.bid-back:hover:not(:disabled) {
+  background: #e5e7eb;
+  transform: translateY(-1px);
+}
+
+.bid-back:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
