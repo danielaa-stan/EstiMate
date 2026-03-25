@@ -1,5 +1,5 @@
 ## Overview
-EstiMATE is a full-stack web platform designed to connect clients with independent professionals. Inspired by marketplaces like Upwork, it streamlines the entire project lifecycle—from posting detailed job requirements to managing competitive bids and formalizing agreements.
+EstiMATE is a full-stack web platform designed to connect clients with independent professionals. Inspired by marketplaces like Upwork, it streamlines the entire project lifecycle - from posting detailed job requirements to managing competitive bids and formalizing agreements.
 
 Built as a Single Page Application (SPA), EstiMATE focuses on performance, transparency, and user experience. It enables seamless interaction between Buyers (clients) and Contractors (freelancers) through a responsive interface backed by a robust relational database.
 
